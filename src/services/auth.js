@@ -1,8 +1,9 @@
 // services/auth.js
 
 import axios from "axios";
+import { API_BASE_URL } from "../config";
 
-const AUTH_URL = "http://localhost:8080/api/v1/auth";
+const AUTH_URL = `${API_BASE_URL}/auth`;
 
 export const login = async (credentials) => {
   const response = await fetch(`${AUTH_URL}/login/`, {

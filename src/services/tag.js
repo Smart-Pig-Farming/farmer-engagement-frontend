@@ -1,6 +1,7 @@
 import axios from "axios";
+import { API_BASE_URL } from "../config";
 
-const TAG_URL = "http://localhost:8080/api/v1/tag";
+const TAG_URL = `${API_BASE_URL}/tag`;
 
 export const getTags = async () => {
   try {

@@ -1,6 +1,7 @@
 import axios from "axios";
+import { API_BASE_URL } from "../config";
 
-const BEST_PRACTICE_URL = "http://localhost:8080/api/v1/best-practice";
+const BEST_PRACTICE_URL = `${API_BASE_URL}/best-practice`;
 
 export const getContents = async () => {
   try {

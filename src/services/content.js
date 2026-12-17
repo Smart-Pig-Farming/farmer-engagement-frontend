@@ -1,6 +1,7 @@
 import axios from "axios";
+import { API_BASE_URL } from "../config";
 
-const CONTENT_URL = "http://localhost:8080/api/v1/content";
+const CONTENT_URL = `${API_BASE_URL}/content`;
 
 export const addContent = async (formData) => {
   try {

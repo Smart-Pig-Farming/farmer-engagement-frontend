@@ -1,6 +1,7 @@
 import axios from "axios";
+import { API_BASE_URL } from "../config";
 
-const STATISTICS_URL = "http://localhost:8080/api/v1/stats";
+const STATISTICS_URL = `${API_BASE_URL}/stats`;
 export const getContents = async () => {
   try {
     const token = localStorage.getItem("authToken");
